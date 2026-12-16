@@ -317,3 +317,73 @@ ul li i:hover{
     margin-left: 20px;
     display: none;
 }
+
+
+
+/*All product page css */
+
+.row-2{
+    justify-content: space-between;
+    margin: 100px auto 50px;
+}
+
+select{
+    border: 1px solid #ff523b;
+    padding: 5px;
+    font-weight: 600;
+}
+
+select:focus{
+    outline: none;
+}
+
+.page-btn{
+    margin: 0 auto 80px;
+}
+
+.page-btn span{
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    line-height: 40px;
+    text-align: center;
+    cursor: pointer;
+    border:  1px solid #ff523b;
+    margin-left: 10px;
+}
+
+.page-btn span:hover{
+    color: #fff;
+    background: #ff523b;
+    box-shadow: 2px red;
+}
+
+
+/* Single Product Css */
+
+.single-product{
+    margin-top: 80px;
+}
+
+.single-product .col-2 img{
+    padding: 2px;
+}
+
+.single-product .col-2{
+    padding: 20px;
+}
+
+.small-img-row{
+    display: flex;
+    justify-content: space-between;
+}
+
+.small-img-row{
+    flex-basis: 24%;
+    cursor: pointer;
+}
+
+.single-product h4{
+    margin: 20px 0;
+    font-size: 22px;
+}
